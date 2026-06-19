@@ -1,5 +1,5 @@
 def saludar(nombre):
-    """Saluda al usario."""
+    """Saluda al usuario."""
     print(f"Hola, {nombre}! Bienvenido a GitHub.")
 
 
